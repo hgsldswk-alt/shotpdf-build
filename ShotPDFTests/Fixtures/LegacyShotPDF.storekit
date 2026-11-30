@@ -1,0 +1,31 @@
+{
+  "identifier": "53401930",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "0.00",
+      "familyShareable": false,
+      "internalID": "6517062084",
+      "localizations": [
+        {
+          "description": "Legacy restore fixture",
+          "displayName": "Legacy transaction",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.hgsldswk.shotpdf.trial",
+      "referenceName": "Legacy restore fixture",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

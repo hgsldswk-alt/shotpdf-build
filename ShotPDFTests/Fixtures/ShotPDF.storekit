@@ -1,0 +1,46 @@
+{
+  "identifier": "53401929",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "6517062083",
+      "localizations": [
+        {
+          "description": "All Premium tools. Buy once. No subscription.",
+          "displayName": "Unlock Premium",
+          "locale": "en_US"
+        },
+        {
+          "description": "買い切りで全プレミアム機能を解除。サブスクなし。",
+          "displayName": "プレミアムを解除",
+          "locale": "ja_JP"
+        },
+        {
+          "description": "一次买断解锁全部高级功能，无订阅。",
+          "displayName": "解锁高级版",
+          "locale": "zh_CN"
+        },
+        {
+          "description": "一次買斷解鎖所有進階功能，無訂閱。",
+          "displayName": "解鎖進階版",
+          "locale": "zh_TW"
+        }
+      ],
+      "productID": "com.hgsldswk.shotpdf.pro",
+      "referenceName": "Lifetime Upgrade",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "ja_JP",
+    "_storefront": "JPN"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
